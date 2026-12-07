@@ -11,6 +11,16 @@
 
 Útfærðu vef með Flask tengt áhugamáli þar sem þú notar upplýsingar frá API (_TVMAZE API er ekki í boði_) ásamt því að vera með persónulegt blogg tengt áhugamálinu. Efnisval (texti og myndir) er valfrjálst en nemendur mega ekki vera með sama API. Gert er ráð fyrir sjálfstæðum vinnubrögðum. 
 
+### Undirbúningur og framkvæmd
+
+Lokaverkefnið er unnið í hópum með 2–3 nemendum. Áður en forritun hefst skaltu velja áhugamál, kanna API sem hentar verkefninu og ákveða hvaða síður og virkni vefurinn þarf að hafa. Skiptið verkum þannig að allir taki þátt í hönnun, forritun, prófunum og kynningu; hver hópmeðlimur þarf að geta útskýrt verkefnið í heild.
+
+Notið þessar leiðbeiningar til að skipuleggja vinnuna:
+
+- [Verkáætlun og verkþættir](Verkaetlun.md)
+- [Skipulagning hóps og verkefnis](Skipulagning.md)
+- [Efnisöflun og val á API](Efnisoflun.md)
+
 ### Listi af APIs
    
    <!-- There’s an amazing amount of data available on the Web. Many web services, like YouTube and GitHub, make their data accessible to third-party applications through an API. Here are some examples of available APIs: -->
@@ -76,7 +86,7 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
 
 ---
 
-#### [Tímaáætlun lokaverkefnis](Skipulag.md)
+#### [Tímaáætlun lokaverkefnis](Verkaetlun.md)
 
 ---
 

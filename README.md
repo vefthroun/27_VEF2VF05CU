@@ -14,7 +14,7 @@
 1. [verkefni. Flask grunnatriði, Jinja: templates.](https://github.com/vefthroun/26H_VEF2VF05CU/tree/main/Verkefni1)
 1. [verkefni. HTML Form, Form vinnsla, CRUD.](https://github.com/vefthroun/26H_VEF2VF05CU/tree/main/Verkefni2)
 1. [verkefni. API, JSON skráarvinnsla.](https://github.com/vefthroun/26H_VEF2VF05CU/tree/main/Verkefni3)
-1. [verkefni. Lokaverkefni.](https://github.com/vefthroun/26H_VEF2VF05CU/tree/main/Verkefni4)
+1. [verkefni. Lokaverkefni.](Verkefni4/README.md)
 
 > hver verkefnamappa inniheldur verklýsingu og námsefni sem tilheyrir því.
 
@@ -37,7 +37,9 @@
         <summary>Verkáætlun, skipulagning og efnisöflun</summary>
         <ul>
             <li>2 eða 3 nemendur vinna saman að lokaverkefni
-            <li>nánari lýsing</li>
+            <li><a href="Verkefni4/Verkaetlun.md">Verkáætlun og verkþættir</a></li>
+            <li><a href="Verkefni4/Skipulagning.md">Skipulagning hóps og verkefnis</a></li>
+            <li><a href="Verkefni4/Efnisoflun.md">Efnisöflun og val á API</a></li>
             <li><strong>Sjálfsmat og mat á samvinnu</strong></li>
         </ul>
     </details>
