@@ -4,18 +4,25 @@
 
 ## Vikuáætlun
 
-| Tímabil | Verkþættir | Afurð og lokaviðmið |
-| --- | --- | --- |
-| Vika 1, tími 1 | Veljið áhugamál og API. Kynnið ykkur skjölun, aðgang, leyfi og takmarkanir. | API valið og staðfest að hægt sé að sækja gögn með að minnsta kosti tveimur ólíkum fyrirspurnum. |
-| Vika 1, tími 2 | Safnið dæmum um gögn, texta og myndir. Skilgreinið notendur, helstu síður og virkni. | Efnisyfirlit, frumdrög að gagnaskipan og skrá yfir heimildir. |
-| Vika 1, tími 3 | Teiknið flæði og útlit. Skiptið verkefnum og setjið upp Flask-verkefnið og útgáfustýringu. | Verkefnagrunnur keyrir; hópurinn hefur sameiginlega verkáætlun. |
-| Vika 1, tími 4 | Útfærið grunnsniðmát, leiðsögn og fyrstu API-beiðni. | Notandi kemst á milli helstu síðna og API-gögn birtast. |
-| Vika 2, tími 1–2 | Ljúkið innskráningu, nýskráningu, sessions og aðgangsstýringum. | Aðgangur að notenda- og stjórnandasíðum er varinn og prófaður. |
-| Vika 2, tími 3–4 | Ljúkið bloggi, TinyDB-vinnslu, API-leit og helstu kröfum. | Grunnkröfur verkefnisins virka; búið er að prófa stofnun, uppfærslu og eyðingu færslna. |
-| Vika 3, tími 1 | Prófið allar kröfur, villutilvik og mismunandi notendahlutverk. Lagið villur. | Prófunarlisti yfirfarinn og engin þekkt alvarleg villa er eftir. |
-| Vika 3, tími 2 | Ljúkið viðmóti, aðgengi, heimildaskrá og valfrjálsum viðbótum ef tími leyfir. | Vefurinn er samræmdur og efni/myndir rétt merkt. |
-| Vika 3, tími 3 | Æfið kynningu. Hver nemandi útskýrir eigin framlag og mikilvæga hluta kóðans. | Kynning nær yfir virkni, API, gagnavinnslu og hönnun. |
-| Vika 3, tími 4 | Pakkið verkefninu, yfirfarið skil og skilið á Canvas samkvæmt skilafresti. | ZIP-skrá inniheldur verkefnið en ekki sýndarumhverfi (`venv`). |
+Nemendur skipta með sér verkefnum og skrá í „Verktaki“-reiti hver ber ábyrgð á verkþáttunum. Þegar allir vinna saman að verkþætti má skrá „Allir“. Hópurinn fer yfir stöðu verkefna í lok hvers tíma og ákveður næstu skref.
+
+| Vika | 1. tími | 2. tími | 3. tími | 4. tími |
+| --- | --- | --- | --- | --- |
+| Vika 1 | Veljið áhugamál og API. Kynnið ykkur skjölun, aðgang, leyfi og takmarkanir. | Safnið dæmum um gögn, texta og myndir. Skilgreinið notendur og helstu síður. | Teiknið flæði og útlit. Setjið upp Flask-verkefnið og útgáfustýringu. | Útfærið grunnsniðmát, leiðsögn og fyrstu API-beiðni. |
+| Verktaki | Allir |  |  |  |
+| Verktaki | Allir |  |  |  |
+| Vika 2 | Útfærið innskráningu, nýskráningu, sessions og aðgangsstýringar. | Ljúkið aðgangsstýringu og prófið notenda- og stjórnandasíður. | Vinnið að bloggi, TinyDB-vinnslu og API-leit. | Ljúkið grunnkröfum og prófið stofnun, uppfærslu og eyðingu færslna. |
+| Verktaki |  |  |  |  |
+| Verktaki |  |  |  |  |
+| Vika 3 | Prófið kröfur, villutilvik og notendahlutverk; lagið villur. | Ljúkið viðmóti, aðgengi og heimildaskrá. Bætið við valfrjálsum þáttum ef tími leyfir. | Æfið kynningu svo allir geti útskýrt framlag sitt og mikilvæga hluta kóðans. | Yfirfarið skil og skilið á Canvas. ZIP-skrá á ekki að innihalda `venv`. |
+| Verktaki |  |  |  |  |
+| Verktaki |  |  |  |  |
+
+## Afurðir áfanganna
+
+- **Eftir viku 1:** API valið og prófað með að minnsta kosti tveimur ólíkum fyrirspurnum; efnisyfirlit, frumdrög að gagnaskipan og heimildaskrá til staðar; verkefnagrunnur keyrir.
+- **Eftir viku 2:** Grunnkröfur verkefnisins virka, þar á meðal API-gögn, bloggfærslur og aðgangsstýringar.
+- **Eftir viku 3:** Prófunum, frágangi og kynningu lokið; skilaskrá tilbúin samkvæmt leiðbeiningum verkefnisins.
 
 ## Verkaskipting og áfangaskil
 
