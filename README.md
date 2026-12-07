@@ -24,13 +24,11 @@
 
 > Prófin eru tekin í lokuðu umhverfi í Canvas
 
-1. Verkefni. <strong>15%</strong>
-    * Flask grunnatriði, Jinja: templates 
+1. Verkefni. Flask grunnatriði, Jinja: templates 
     * **Stöðupróf 1** (15%)
-1. Verkefni. <strong>15%</strong> 
-    * HTML Form, Form vinnsla, CRUD 
+1. Verkefni. HTML Form, Form vinnsla, CRUD 
     * **Stöðupróf 2** (15%)
-1. Verkefni. <strong>20%</strong> 
+1. Verkefni.
     * API beiðnir 
     * JSON skráarvinnsla 
     * **Stöðupróf 3 - Lykilmatsþáttur**  (20%)
