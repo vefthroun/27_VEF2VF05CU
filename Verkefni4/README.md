@@ -38,7 +38,7 @@ Notið þessar leiðbeiningar til að skipuleggja vinnuna:
 
 Matþættir eru í verkefni 4 **í Canvas**. (_í vinnslu_)
 
-#### Eftirfarandi verkþættir eru metnir til einkunna: verkefni 1-4 (70%)
+#### Eftirfarandi verkþættir eru metnir til einkunna: verkefni 1-3 (70%)
 
 1. **(10%)** Jinja: inheritance, include, skilyrðissetnignar, lykkjunotkun, filter, url_for, breytur. 
 1. **(5%)** PicoCSS eða eigið CSS safn fyrir uppsetningu og útlit. 
@@ -52,7 +52,7 @@ Matþættir eru í verkefni 4 **í Canvas**. (_í vinnslu_)
    * Hnappur til að búa til blogfærslu -> síða með HTML Form til að skrifa nýja blogfærslu, Flash tilkynning.
    * Hnappur til að uppfæra blogfærslu -> síða með HTML Form til að uppfæra blogfærslu, Flash tilkynning.
    * Hnappur til að eyða blogfærslu -> FLash tilkynning 
-1. **(10%)** Stjónborð (_Admin dashboard_) með töfluuppsetningu [sýnidæmi](https://blog-admin-ui.netlify.app/). 
+1. **(10%)** Stjórnborð (_Admin dashboard_) með töfluuppsetningu [sýnidæmi](https://blog-admin-ui.netlify.app/). 
    * Einungis notandi með session `role='admin'` getur komist á admin síðuna  
    *  Yfirlit notenda (_users_) í töflu
    *  Hnappur til að eyða notenda úr gagnagrunni -> FLash tilkynning
