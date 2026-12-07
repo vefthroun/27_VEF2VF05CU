@@ -38,7 +38,7 @@
         <ul>
             <li>2 eða 3 nemendur vinna saman að lokaverkefni
             <li>nánari lýsing</li>
-            <li>**Sjálfsmat og mat á samvinnu**</li>
+            <li><h4>Sjálfsmat og mat á samvinnu</h4></li>
         </ul>
     </details>
 1. Lokaverkefni.  Nemendur kynna / verja verkefni - **Lykilmatsþáttur 25%**  
