@@ -1,0 +1,47 @@
+# JSON Kóðadæmi
+
+1. [JSON sýnidæmi](2_JSON_EXAMPLES.json)
+1. [JSON í Dictionary](3_JsonToDictionary.py)
+1. [Dictionary í JSON](4_dictionaryToJson.py)
+1. [Að lesa úr JSON skrá](5_lesa_skra.py)
+1. [Að skrifa í skrá](6_skrifaSkra.py)
+1. [Að skrifa í JSON skrá](6_skrifa_Json_skra.py)
+1. [Að lesa úr JSON skrá hýst á Github (https) með urllib](7_urllib_request.py)
+
+<details>
+<summary>Bjargir</summary>
+
+* [CRUD aðgerðir með dictionary](https://www.freecodecamp.org/news/everything-you-need-to-know-about-python-dictionaries/)
+* [CRUD aðgerðir með JSON skrá](https://tecadmin.net/crud-operations-on-json-files-with-python/#google_vignette)
+* [JSON Support in Flask](https://tedboy.github.io/flask/interface_api.json_support.html#module-flask.json)
+* [Python's urllib.request for HTTP Requests](https://realpython.com/urllib-request/)
+* [Working with JSON data](https://www.youtube.com/watch?v=9N6a-VLBa2I) _(YouTube)_
+* [Append to JSON file using Python](https://www.geeksforgeeks.org/append-to-json-file-using-python/)
+* [CRUD aðgerðir með Flask og JSON](https://github.com/oritzio/flask_crud_json)
+* [REST API CRUD operations, beginners guide](https://medium.com/@mathur.danduprolu/building-restful-apis-with-flask-a-beginners-guide-to-crud-operations-part-2-7-4ff74083a3ee)
+* [Fixing the SSL CERTIFICATE_VERIFY_FAILED Error](https://realpython.com/urllib-request/#fixing-the-ssl-certificate_verify_failed-error), hér er dæmi um [kóðalausn](https://github.com/vefthroun/Vefforritun1/blob/main/Verkefni4/JSON/certifi_fix.PNG)
+<!-- 
+og [Certify](https://certifi.io/)
+-->
+</details>
+
+---
+
+### API
+
+[API](https://www.youtube.com/watch?v=s7wmiS2mSXY) (application programming interface) stendur fyrir forritunarviðmót. API er notað til að sækja gögn á milli kerfa, [nánar um API](https://zapier.com/learn/apis/chapter-1-introduction-to-apis/).
+
+Ein vinsælasta leiðin til að smíða forritaskil (API) er REST arkitektúrstíllinn. Python býður upp á frábær verkfæri, ekki aðeins til að sækja gögn úr REST API heldur einnig til að smíða þín eigin Python REST API.
+
+1. [Að búa til sinn eigin REST API](API.py) 
+1. [Að vinna úr dictionary sem kemur frá API](8_dictionary_API.py)
+
+<details>
+<summary>Bjargir</summary>
+
+- [Python and REST APIs: Interacting With Web Services](https://realpython.com/api-integration-in-python/)
+- [Creating Web APIs with Python and Flask](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
+- [REST API using Flask in 7 minutes](https://towardsdatascience.com/launch-your-own-rest-api-using-flask-python-in-7-minutes-c4373eb34239) 
+- [Postman VSCode viðbót](Postman/README.md) til að prófa að gera API fyrirspurnir.
+
+</details>
