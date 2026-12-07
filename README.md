@@ -32,10 +32,11 @@
     * API beiðnir 
     * JSON skráarvinnsla 
     * **Stöðupróf 3 - Lykilmatsþáttur**  (20%)
-1. Hópverkefni (2-3) - **25%**  
+1. Hópverkefni  - **25%**  
     <details>
         <summary>Verkáætlun, skipulagning og efnisöflun</summary>
         <ul>
+            <li>2 eða 3 nemendur vinna saman að lokaverkefni
             <li>nánari lýsing</li>
         </ul>
     </details>
