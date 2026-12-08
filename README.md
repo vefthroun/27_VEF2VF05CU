@@ -37,6 +37,7 @@
 1. Lokaverkefni. **Hópverkefni**.
    <ul>
       <li>2 eða 3 nemendur vinna saman að lokaverkefni</li>
+      <li><strong>Samvinna (10%)</strong>strong></li>
       <li>
          <details>
            <summary><strong>Verkáætlun (10%)</strong></summary>
@@ -48,7 +49,6 @@
            </ul>
          </details>
       </li>
-      <li>Samvinna (10%)</li>
 1. Lokaverkefni. **Lykilmatsþáttur 30%**
     * Nemendur vinna lokaverkefnið samkvæmt eign verkáætlun 
     * <details>
