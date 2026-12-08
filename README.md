@@ -24,19 +24,26 @@
 
 > Prófin eru tekin í lokuðu umhverfi í Canvas
 
-1. Verkefni. <strong>15%</strong>
-    * Flask grunnatriði, Jinja: templates (7%)
-    * Stöðupróf 1 (8%)
-1. Verkefni. <strong>15%</strong> 
-    * HTML Form, Form vinnsla, CRUD (7%)
-    * Stöðupróf 2 (8%)
-1. Verkefni. <strong>20%</strong> 
-    * API beiðnir (5%)
-    * JSON skráarvinnsla (5%)
-    * Stöðupróf 3  (10%)
-1. Próf úr verkefnum 1, 2 og 3 - **Lykilmatsþáttur 25%**  
-1. Lokaverkefni. **Lykilmatsþáttur 25%**  
-    * Nemendur skila inn verklýsingu með lokaverkefninu
+1. Verkefni. 
+    * Flask grunnatriði, Jinja: templates 
+    * Stöðupróf 1 <strong>15%</strong>
+1. Verkefni. 
+    * HTML Form, Form vinnsla, CRUD
+    * Stöðupróf 2 <strong>15%</strong> 
+1. Verkefni.  
+    * API beiðnir 
+    * JSON skráarvinnsla 
+    * Stöðupróf 3  <strong>20%</strong>
+1. Lokaverkefni. **Hópverkefni 25%**
+    * 2 eða 3 nenmendur vinna saman að lokaverkefni
+    * Verkáætlun
+    * Tímaáætlun
+    * Efnisöflun
+    * Skipulag
+    * Forvinnsla - verklýsing
+1. Lokaverkefni. **Lykilmatsþáttur 25%**
+    * Nemendur vinna lokaverkefnið samkvæmt eign verkáætlun 
+    * Nemendur skila inn verkáætlun, verklýsingu og niðurstöðum samvinnu með lokaverkefninu
     <details>
         <summary><strong>Matsþættir verklýsingar</strong></summary>
         <ul>
