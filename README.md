@@ -34,23 +34,22 @@
     * API beiðnir 
     * JSON skráarvinnsla 
     * Stöðupróf 3  <strong>20%</strong>
-1. Lokaverkefni. **Hópverkefni 25%**
+1. Lokaverkefni. **Hópverkefni 20%**
     * 2 eða 3 nenmendur vinna saman að lokaverkefni
     * Verkáætlun
     * Tímaáætlun
     * Efnisöflun
     * Skipulag
-    * Forvinnsla - verklýsing
-1. Lokaverkefni. **Lykilmatsþáttur 25%**
+    * Niðurstöðum samvinnu (Sjálfsmat 10%)
+1. Lokaverkefni. **Lykilmatsþáttur 30%**
     * Nemendur vinna lokaverkefnið samkvæmt eign verkáætlun 
-    * Nemendur skila inn verkáætlun, verklýsingu og niðurstöðum samvinnu með lokaverkefninu
-    <details>
-        <summary><strong>Matsþættir verklýsingar</strong></summary>
-        <ul>
-        <li>Virkni vefsins - almenn lýsing</li>
-        <li>Api virkni - endapunktar og þáttun</li>
-        <li> Umsjónarkerfi notenda - almenn lýsing</li>
-        <li>Lýsing á virkni kóðans í Flask forritinu</li>
-        <li>Lýsing á virkni Jinja sniðmátsins </li>
-        <li>Nýungar, almenn lýsing á hvað er notað umfram grunnkröfur</li>
-    </details>
+    * <details>
+           <summary><strong>Matsþættir verklýsingar</strong></summary>
+           <ul>
+           <li>Virkni vefsins - almenn lýsing</li>
+           <li>Api virkni - endapunktar og þáttun</li>
+           <li> Umsjónarkerfi notenda - almenn lýsing</li>
+           <li>Lýsing á virkni kóðans í Flask forritinu</li>
+           <li>Lýsing á virkni Jinja sniðmátsins </li>
+           <li>Nýungar, almenn lýsing á hvað er notað umfram grunnkröfur</li>
+       </details>
