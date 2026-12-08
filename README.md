@@ -53,7 +53,7 @@
     * Nemendur vinna lokaverkefnið samkvæmt eigin verkáætlun
     * Verkefnaskýrslu er skilað með lokaverkefninu
     * <details>
-           <summary><strong>Matsþættir verklýsingar</strong></summary>
+           <summary><strong>Matsþættir</strong></summary>
            <ul>
            <li>Virkni vefsins - almenn lýsing</li>
            <li>Api virkni - endapunktar og þáttun</li>
