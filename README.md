@@ -34,8 +34,8 @@
     * API beiðnir 
     * JSON skráarvinnsla 
     * **Stöðupróf 3, 20%**.
-1. Lokaverkefni. **Hópverkefni 20%**
-    * 2 eða 3 nenmendur vinna saman að lokaverkefni
+1. Lokaverkefni. **Hópverkefni 20%**.
+    * 2 eða 3 nemendur vinna saman að lokaverkefni
     * Verkáætlun
     * Tímaáætlun
     * Efnisöflun
