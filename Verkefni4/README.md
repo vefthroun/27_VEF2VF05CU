@@ -3,23 +3,13 @@
 - 25% af heildareinkunn
 - **Lykilmatsþáttur**
 - Viðfangsefni: Allt námsefni
-- Nemendur kynna verkefni sín í síðustu viku spannar
+- Nemendur skila inn verklýsingu með lokaverkefninu
 
 ---
 
 ### Verkefnalýsing
 
 Útfærðu vef með Flask tengt áhugamáli þar sem þú notar upplýsingar frá API (_TVMAZE API er ekki í boði_) ásamt því að vera með persónulegt blogg tengt áhugamálinu. Efnisval (texti og myndir) er valfrjálst en nemendur mega ekki vera með sama API. Gert er ráð fyrir sjálfstæðum vinnubrögðum. 
-
-### Undirbúningur og framkvæmd
-
-Lokaverkefnið er unnið í hópum með 2–3 nemendum. Áður en forritun hefst skaltu velja áhugamál, kanna API sem hentar verkefninu og ákveða hvaða síður og virkni vefurinn þarf að hafa. Skiptið verkum þannig að allir taki þátt í hönnun, forritun, prófunum og kynningu; hver hópmeðlimur þarf að geta útskýrt verkefnið í heild.
-
-Notið þessar leiðbeiningar til að skipuleggja vinnuna:
-
-- [Verkáætlun og verkþættir](Verkaetlun.md)
-- [Skipulagning hóps og verkefnis](Skipulagning.md)
-- [Efnisöflun og val á API](Efnisoflun.md)
 
 ### Listi af APIs
    
@@ -38,7 +28,7 @@ Notið þessar leiðbeiningar til að skipuleggja vinnuna:
 
 Matþættir eru í verkefni 4 **í Canvas**. (_í vinnslu_)
 
-#### Eftirfarandi verkþættir eru metnir til einkunna: verkefni 1-3 (70%)
+#### Eftirfarandi verkþættir eru metnir til einkunna: verkefni 1-4 (70%)
 
 1. **(10%)** Jinja: inheritance, include, skilyrðissetnignar, lykkjunotkun, filter, url_for, breytur. 
 1. **(5%)** PicoCSS eða eigið CSS safn fyrir uppsetningu og útlit. 
@@ -52,7 +42,7 @@ Matþættir eru í verkefni 4 **í Canvas**. (_í vinnslu_)
    * Hnappur til að búa til blogfærslu -> síða með HTML Form til að skrifa nýja blogfærslu, Flash tilkynning.
    * Hnappur til að uppfæra blogfærslu -> síða með HTML Form til að uppfæra blogfærslu, Flash tilkynning.
    * Hnappur til að eyða blogfærslu -> FLash tilkynning 
-1. **(10%)** Stjórnborð (_Admin dashboard_) með töfluuppsetningu [sýnidæmi](https://blog-admin-ui.netlify.app/). 
+1. **(10%)** Stjónborð (_Admin dashboard_) með töfluuppsetningu [sýnidæmi](https://blog-admin-ui.netlify.app/). 
    * Einungis notandi með session `role='admin'` getur komist á admin síðuna  
    *  Yfirlit notenda (_users_) í töflu
    *  Hnappur til að eyða notenda úr gagnagrunni -> FLash tilkynning
@@ -62,7 +52,7 @@ Matþættir eru í verkefni 4 **í Canvas**. (_í vinnslu_)
 
    
 
-#### Nýjungar: (30%)
+### Nýjungar: (30%)
 
 Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir **valmöguleikar** í boði:
 
@@ -79,14 +69,20 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
 
 ---
 
-#### Kynning á lokaverkefni
+### Verkefnaskýrsla.
 
-1. Nemendur kynna kennara verkefni sitt, útskýra alla helstu ofangreinda virkni, eins og tími gefst. 
-   - **Ef nemandi getur ekki gert grein fyrir kóða sínum, útskýrt útfærslu eða virkni þá fær lokaverkefnið falleinkunn**  
+1. Nemendur skila verkefnaskýrslu um lokaverkefnið:
+   * Hvaða efni var valið og úttskýrið í stuttu máli skipulagið sem þú ert með í vefnum og leiðakerfi.
+   * Hvaða **API** er notaður og til hvers endapunktar (_endpoints_) eru notaðir.
+     * Td. hvað er hægt að leita að og hvað geta notendur náð í að eigin vali.
+   * Útskýrið hvaða nýungar eru í vefnum umfram kröfulista lokaverkefnisins.
+1. Verkefnaskýrslunni er skilað í lok spannar, 11. desember ásamt lokaverkefninu í **Canvas**.
+1. **Ef nemandi getur ekki gert grein fyrir kóða sínum, útskýrt útfærslu eða virkni þá er sú virkni tekin út og <br>lokaverkefnið metið út frá þeirri stöðu**.
+
 
 ---
 
-#### [Tímaáætlun lokaverkefnis](Verkaetlun.md)
+#### [Tímaáætlun lokaverkefnis](Skipulag.md)
 
 ---
 
