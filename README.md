@@ -26,14 +26,14 @@
 
 1. Verkefni. 
     * Flask grunnatriði, Jinja: templates 
-    * <strong>Stöðupróf 1 15%</strong>
+    * **Stöðupróf 1, 15%**.
 1. Verkefni. 
     * HTML Form, Form vinnsla, CRUD
-    * <strong>Stöðupróf 2 15%</strong> 
+    * **Stöðupróf 2, 15%**.
 1. Verkefni.  
     * API beiðnir 
     * JSON skráarvinnsla 
-    * <strong>Stöðupróf 3  20%</strong>
+    * **Stöðupróf 3, 20%**.
 1. Lokaverkefni. **Hópverkefni 20%**
     * 2 eða 3 nenmendur vinna saman að lokaverkefni
     * Verkáætlun
