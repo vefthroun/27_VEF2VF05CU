@@ -36,10 +36,15 @@
     * **Stöðupróf 3, 20%**.
 1. Lokaverkefni. **Hópverkefni 20%**.
     * 2 eða 3 nemendur vinna saman að lokaverkefni
-    * Verkáætlun
-    * Tímaáætlun
-    * Efnisöflun
-    * Skipulag
+    * <details>
+           <summary><strong>Verkáætlun (10%)</strong>strong></summary>
+           <ul>
+              <li>Tímaáætlun</li>
+              <li>Verkefnaskipting</li>
+              <li>Efnisöflun</li>
+              <li>Skipulag</li>
+           </ul>
+      </details>
     * Niðurstöðum samvinnu (_Sjálfsmat 10%_)
 1. Lokaverkefni. **Lykilmatsþáttur 30%**
     * Nemendur vinna lokaverkefnið samkvæmt eign verkáætlun 
