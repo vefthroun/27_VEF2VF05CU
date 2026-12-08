@@ -50,7 +50,8 @@
          </details>
       </li>
 1. Lokaverkefni. **Lykilmatsþáttur 30%**
-    * Nemendur vinna lokaverkefnið samkvæmt eign verkáætlun 
+    * Nemendur vinna lokaverkefnið samkvæmt eign verkáætlun
+    * Verkefnaskýrslu er skilað með lokaverkefninu
     * <details>
            <summary><strong>Matsþættir verklýsingar</strong></summary>
            <ul>
