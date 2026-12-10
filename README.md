@@ -46,6 +46,7 @@
               <li>Verkefnaskipting</li>
               <li>Efnisöflun</li>
               <li>Skipulag</li>
+              <li>Verkefnaskýrsla</li>
            </ul>
          </details>
       </li>
