@@ -24,26 +24,41 @@
 
 > Prófin eru tekin í lokuðu umhverfi í Canvas
 
-1. Verkefni. <strong>15%</strong>
-    * Flask grunnatriði, Jinja: templates (7%)
-    * Stöðupróf 1 (8%)
-1. Verkefni. <strong>15%</strong> 
-    * HTML Form, Form vinnsla, CRUD (7%)
-    * Stöðupróf 2 (8%)
-1. Verkefni. <strong>20%</strong> 
-    * API beiðnir (5%)
-    * JSON skráarvinnsla (5%)
-    * Stöðupróf 3  (10%)
-1. Próf úr verkefnum 1, 2 og 3 - **Lykilmatsþáttur 25%**  
-1. Lokaverkefni. **Lykilmatsþáttur 25%**  
-    * Nemendur skila inn verklýsingu með lokaverkefninu
-    <details>
-        <summary><strong>Matsþættir verklýsingar</strong></summary>
-        <ul>
-        <li>Virkni vefsins - almenn lýsing</li>
-        <li>Api virkni - endapunktar og þáttun</li>
-        <li> Umsjónarkerfi notenda - almenn lýsing</li>
-        <li>Lýsing á virkni kóðans í Flask forritinu</li>
-        <li>Lýsing á virkni Jinja sniðmátsins </li>
-        <li>Nýungar, almenn lýsing á hvað er notað umfram grunnkröfur</li>
-    </details>
+1. Verkefni. 
+    * Flask grunnatriði, Jinja: templates 
+    * **Stöðupróf 1, 15%**.
+1. Verkefni. 
+    * HTML Form, Form vinnsla, CRUD
+    * **Stöðupróf 2, 15%**.
+1. Verkefni.  
+    * API beiðnir 
+    * JSON skráarvinnsla 
+    * **Stöðupróf 3, 20%**.
+1. Lokaverkefni. **Hópverkefni**.
+   <ul>
+      <li>2 eða 3 nemendur vinna saman að lokaverkefni</li>
+      <li><strong>Samvinna (10%)</strong></li>
+      <li>
+         <details>
+           <summary><strong>Verkáætlun (10%)</strong></summary>
+           <ul>
+              <li>Tímaáætlun</li>
+              <li>Verkefnaskipting</li>
+              <li>Efnisöflun</li>
+              <li>Skipulag</li>
+           </ul>
+         </details>
+      </li>
+1. Lokaverkefni. **Lykilmatsþáttur 30%**
+    * Nemendur vinna lokaverkefnið samkvæmt eigin verkáætlun
+    * Verkefnaskýrslu er skilað með lokaverkefninu
+    * <details>
+           <summary><strong>Matsþættir</strong></summary>
+           <ul>
+           <li>Virkni vefsins - almenn lýsing</li>
+           <li>Api virkni - endapunktar og þáttun</li>
+           <li> Umsjónarkerfi notenda - almenn lýsing</li>
+           <li>Lýsing á virkni kóðans í Flask forritinu</li>
+           <li>Lýsing á virkni Jinja sniðmátsins </li>
+           <li>Nýungar, almenn lýsing á hvað er notað umfram grunnkröfur</li>
+       </details>
