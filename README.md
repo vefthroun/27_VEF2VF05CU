@@ -40,19 +40,18 @@
       <li><strong>Samvinna (10%)</strong></li>
       <li>
          <details>
-           <summary><strong>Verkáætlun (10%)</strong></summary>
+           <summary><strong>Verkefnaskýrsla (10%)</strong></summary>
            <ul>
               <li>Tímaáætlun</li>
               <li>Verkefnaskipting</li>
               <li>Efnisöflun</li>
               <li>Skipulag</li>
-              <li>Verkefnaskýrsla</li>
+              <li>Verkefnaskýrslu er skilað með lokaverkefninu</li>
            </ul>
          </details>
       </li>
 1. Lokaverkefni. **Lykilmatsþáttur 30%**
     * Nemendur vinna lokaverkefnið samkvæmt eigin verkáætlun
-    * Verkefnaskýrslu er skilað með lokaverkefninu
     * <details>
            <summary><strong>Matsþættir</strong></summary>
            <ul>
